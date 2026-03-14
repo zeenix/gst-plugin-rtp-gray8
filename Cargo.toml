@@ -1,0 +1,18 @@
+[package]
+name = "gst-plugin-rtp-gray8"
+version = "0.1.0"
+edition = "2021"
+description = "GStreamer RTP payloader/depayloader for GRAY8 raw video (RFC 4175)"
+repository = "https://github.com/zeenix/gst-plugin-rtp-gray8"
+authors = ["Zeeshan Ali Khan <zeenix@gmail.com>"]
+
+[lib]
+name = "gstrtpgray8"
+crate-type = ["cdylib"]
+
+[dependencies]
+gst       = { package = "gstreamer",       version = "0.23" }
+gst-rtp   = { package = "gstreamer-rtp",   version = "0.23", features = ["v1_20"] }
+gst-video = { package = "gstreamer-video", version = "0.23" }
+glib      = "0.20"
+once_cell = "1"
